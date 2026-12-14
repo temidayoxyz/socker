@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Socker Chokladateljé AB · Stockholm</span>
+      <span class="footer-copy">© 2026 Socker Chokladateljé AB, Stockholm</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/socker" target="_blank" rel="noopener noreferrer" aria-label="Socker on GitHub">
         ${GH_ICON} temidayoxyz/socker
       </a>
